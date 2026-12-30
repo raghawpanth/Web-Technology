@@ -1,0 +1,109 @@
+/* Element Selector */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+/* Grouping Selector */
+h2, h3 {
+    color: #174a85;
+}
+
+/* Header */
+header {
+    background-color: #174a85;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Navigation */
+nav {
+    background-color: #222;
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+    gap: 30px;
+}
+
+/* Descendant Selector */
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Link States */
+nav a:hover {
+    color: #66b3ff;
+}
+
+/* ID Selector */
+#courses {
+    padding: 25px;
+    text-align: center;
+}
+
+/* Class Selector */
+.course-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Course Cards */
+.course-card {
+    background-color: white;
+    width: 250px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    margin: 10px;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+/* Card Hover Effect */
+.course-card:hover {
+    box-shadow: 0 4px 10px #bbb;
+}
+
+/* About Section */
+#about {
+    text-align: center;
+    padding: 25px;
+    background-color: #e8eef5;
+}
+
+/* Footer */
+footer {
+    background-color: #174a85;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .course-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .course-card {
+        width: 90%;
+    }
+
+    header {
+        padding: 15px;
+    }
+}
